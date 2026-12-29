@@ -1,6 +1,6 @@
 # Beamlight for UT99
 
-[**Download Beamlight 0.2.0 for Windows x64**](https://raw.githubusercontent.com/giresun27/Beamlight-UT99/main/downloads/Beamlight-UT99-v0.2.0-win-x64.zip) · [Get UT99 from OldUnreal](https://www.oldunreal.com/downloads/unrealtournament/full-game-installers/) · [Previous preview](https://github.com/giresun27/Beamlight-UT99/releases/tag/v0.1.0)
+[**Download Beamlight 0.2.1 for Windows x64**](https://raw.githubusercontent.com/giresun27/Beamlight-UT99/main/downloads/Beamlight-UT99-v0.2.1-win-x64.zip) · [Get UT99 from OldUnreal](https://www.oldunreal.com/downloads/unrealtournament/full-game-installers/) · [Previous preview](https://github.com/giresun27/Beamlight-UT99/releases/tag/v0.1.0)
 
 One OpenGL preset for Unreal Tournament (1999). Set up a clean profile or bring your controls across from your own UT99. Both options create a separate game copy and select **Preset 5**.
 
@@ -15,6 +15,7 @@ The launcher targets 64-bit Windows 10 and 11 with .NET Framework 4.8 and the 46
 
 ## What's new
 
+- Update checks follow the Windows TLS policy. If you have preview 0.2.0, download 0.2.1 here once to get this fix.
 - A single Preset 5 profile with OpenGL, a requested 465 FPS limit, raw mouse input, low detail and reduced effects. The preset also sets movement, player models and the active InstaGib+ crosshair in the copy.
 - Two setup paths. Import keeps normal key bindings. Recognized legacy preset switches on keys 1–5 become weapon keys. Custom scripts, launch arguments and demos stay with the original installation.
 - Local IG+ compatibility checks. If a matching pair of IG+ files is already installed or cached, setup can reuse it. When a supported local dot texture is unavailable, the profile uses built-in IG+ crosshair layers. Servers and mods can change how these settings appear.
@@ -34,10 +35,10 @@ Select **Check for updates** to check this repository. Confirm a newer download,
 
 ## Download verification
 
-The Windows executable does not have a publisher certificate. For the first download, compare the SHA-256 of `Beamlight-UT99-v0.2.0-win-x64.zip` with the value below. The in-app update check verifies the project's signed release record. Offline play remains available when the update service is unavailable.
+The Windows executable does not have a publisher certificate. For the first download, compare the SHA-256 of `Beamlight-UT99-v0.2.1-win-x64.zip` with the value below. The in-app update check verifies the project's signed release record. Offline play remains available when the update service is unavailable.
 
 ```text
-6ccd98a33d7ecb45f60d8b2ee86aee4a293e2f46dd7153de1c5cfc4bdba92435
+d4921f1d772f3605097a1054f00388ab9353fad6783165b1f8a6856c355132e5
 ```
 
 Only import a game you trust. It may include executable code and mods. Beamlight does not install a driver or change your power plan. Frame times, FPS and compatibility with individual servers vary by system and game build.
