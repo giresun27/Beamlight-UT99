@@ -1,8 +1,12 @@
 # Beamlight for UT99
 
-[**Download Beamlight 0.2.2 for Windows x64**](https://raw.githubusercontent.com/giresun27/Beamlight-UT99/main/downloads/Beamlight-UT99-v0.2.2-win-x64.zip) · [Get UT99 from OldUnreal](https://www.oldunreal.com/downloads/unrealtournament/full-game-installers/) · [Previous preview](https://github.com/giresun27/Beamlight-UT99/releases/tag/v0.1.0)
+[**Download Beamlight 0.2.3 for Windows x64**](https://raw.githubusercontent.com/giresun27/Beamlight-UT99/main/downloads/Beamlight-UT99-v0.2.3-win-x64.zip) · [Get UT99 from OldUnreal](https://www.oldunreal.com/downloads/unrealtournament/full-game-installers/) · [Previous preview](https://github.com/giresun27/Beamlight-UT99/releases/tag/v0.1.0)
 
 One OpenGL preset for Unreal Tournament (1999). Set up a clean profile or bring your controls across from your own UT99. Both options create a separate game copy and select **Preset 5**.
+
+### Already have a Beamlight copy?
+
+If UT99 reported `Could not load splash logo: ..\Help\Logo.bmp`, close UT99, finish any pending recovery and open Beamlight 0.2.3. Select **Play Preset 5** on the existing copy. The launcher supplies a missing startup image in that copy. You can keep your player settings, bindings and demos. **FirstBeam Off** is a separate IG+ compatibility notice.
 
 ## Start playing
 
@@ -14,6 +18,10 @@ One OpenGL preset for Unreal Tournament (1999). Set up a clean profile or bring 
 The launcher targets 64-bit Windows 10 and 11 with .NET Framework 4.8 and the 469f Windows x64 game. Use a standard local NTFS installation with OpenGL support. Leave enough space for another copy of the game. The ZIP contains the launcher and its guide. Get the game and any server-specific mods separately.
 
 ## What's new
+
+- **Fixed missing UT99 startup pictures.** Both setup options now copy an available `Help\Logo.bmp` and the five standard `Splash0.bmp` through `Splash4.bmp` files. Beamlight adds its own logo only if the managed copy lacks one. If an existing picture is damaged, setup or play stops so that you can keep your files and import a working installation.
+
+## Features and compatibility
 
 - **Windows administrator accounts.** If Windows starts Beamlight with elevated rights, Beamlight opens a limited copy under the same account before setup, import, play or updates. Your existing game copy stays available. A normal launch goes straight to the dashboard.
 - If an earlier launcher blocks the update, **download the ZIP above once**. Use a fresh folder. If Windows forces this file to run as administrator, check the Compatibility tab of its properties. Keep Windows security settings enabled.
@@ -30,16 +38,16 @@ Keep Beamlight open until UT99 exits. Avoid saving or switching crosshair preset
 
 ## Updates and rollback
 
-Select **Check for updates** to check this repository. Confirm a newer download, unzip it into a new folder, close the old launcher and open the new executable. If you used 0.1.0, complete any pending recovery before switching.
+Select **Check for updates** to check this repository. Confirm a newer download, unzip it into a new folder, close the old launcher and open the new executable. Finish any pending profile recovery before switching.
 
 **Open folder** locates the game copy under `%LOCALAPPDATA%\Beamlight\OpenGL\Games`. To go back, let the session finish and open your original installation. Save new binds and recordings from the copy before removing it.
 
 ## Download verification
 
-The Windows executable does not have a publisher certificate. For the first download, compare the SHA-256 of `Beamlight-UT99-v0.2.2-win-x64.zip` with the value below. The in-app update check verifies the project's signed release record. Offline play remains available when the update service is unavailable.
+The Windows executable does not have a publisher certificate. For the first download, compare the SHA-256 of `Beamlight-UT99-v0.2.3-win-x64.zip` with the value below. The in-app update check verifies the project's signed release record. Offline play remains available when the update service is unavailable.
 
 ```text
-c0ad54bb116e85511bb03917eab8b95c7dddf56b8253a50a812fe70266c8300b
+5ffbd2dd3dcf44ddfe4826fa075d31cbdcb9223711129ff2e0d25bccb128590a
 ```
 
 Only import a game you trust. It may include executable code and mods. Beamlight does not install a driver or change your power plan. Frame times, FPS and compatibility with individual servers vary by system and game build.
